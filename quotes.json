@@ -1,0 +1,12 @@
+[
+  { "quote": "First, solve the problem. Then, write the code.", "author": "John Johnson" },
+  { "quote": "Simplicity is prerequisite for reliability.", "author": "Edsger W. Dijkstra" },
+  { "quote": "Make it work, make it right, make it fast.", "author": "Kent Beck" },
+  { "quote": "Quiet progress every single day beats sudden bursts of noise.", "author": "Unknown" },
+  { "quote": "Code is like humor. When you have to explain it, it’s bad.", "author": "Cory House" },
+  { "quote": "The best error message is the one that never shows up.", "author": "Thomas Fuchs" },
+  { "quote": "Discipline is choosing between what you want now and what you want most.", "author": "Abraham Lincoln" },
+  { "quote": "Programs must be written for people to read, and only incidentally for machines to execute.", "author": "Harold Abelson" },
+  { "quote": "Small consistent commits compound into things people think are impossible.", "author": "Unknown" },
+  { "quote": "Talk is cheap. Show me the code.", "author": "Linus Torvalds" }
+]
