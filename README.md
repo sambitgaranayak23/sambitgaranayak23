@@ -50,7 +50,7 @@ current_explorations:
 <div align="center">
 
 <!-- QUOTE_START -->
-> *"First, solve the problem. Then, write the code."* — **John Johnson**
+> *"Small consistent commits compound into things people think are impossible."* — **Unknown**
 <!-- QUOTE_END -->
 
 </div>
