@@ -50,7 +50,7 @@ current_explorations:
 <div align="center">
 
 <!-- QUOTE_START -->
-> *"Small consistent commits compound into things people think are impossible."* — **Unknown**
+> *"Quiet progress every single day beats sudden bursts of noise."* — **Unknown**
 <!-- QUOTE_END -->
 
 </div>
