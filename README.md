@@ -50,7 +50,7 @@ current_explorations:
 <div align="center">
 
 <!-- QUOTE_START -->
-> *"Quiet progress every single day beats sudden bursts of noise."* — **Unknown**
+> *"Programs must be written for people to read, and only incidentally for machines to execute."* — **Harold Abelson**
 <!-- QUOTE_END -->
 
 </div>
