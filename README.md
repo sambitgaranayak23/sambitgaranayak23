@@ -50,7 +50,7 @@ current_explorations:
 <div align="center">
 
 <!-- QUOTE_START -->
-> *"First, solve the problem. Then, write the code."* — **John Johnson**
+> *"Quiet progress every single day beats sudden bursts of noise."* — **Unknown**
 <!-- QUOTE_END -->
 
 </div>
