@@ -50,7 +50,7 @@ current_explorations:
 <div align="center">
 
 <!-- QUOTE_START -->
-> *"Quiet progress every single day beats sudden bursts of noise."* — **Unknown**
+> *"Simplicity is prerequisite for reliability."* — **Edsger W. Dijkstra**
 <!-- QUOTE_END -->
 
 </div>
