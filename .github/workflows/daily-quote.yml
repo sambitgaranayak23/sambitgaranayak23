@@ -1,0 +1,72 @@
+name: Daily Dev Quote Commit
+
+on:
+  schedule:
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-quote:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update quote in README.md
+        run: |
+          python3 - << 'EOF'
+          import datetime, pathlib
+
+          quotes = [
+              "Simplicity is prerequisite for reliability.",
+              "Ship small improvements every day—consistency compounds faster than hype.",
+              "Half of software engineering is debugging code you wrote two weeks ago with confidence.",
+              "Every error log is just the system telling you where to look next.",
+              "Progress rarely looks loud; most days it is just showing up and pushing one clean commit.",
+              "Good heuristics beat blind guessing; clean code beats clever confusion.",
+              "You do not need everything figured out on day one—just build the next working piece.",
+              "Real growth happens in the quiet hours between stuck and solved.",
+              "A broken build at 1 AM teaches more than ten tutorials ever will.",
+              "Keep your stack simple, your commits honest, and your curiosity stubborn.",
+              "Some days you ship features; other days you survive bugs—both count.",
+              "Strong fundamentals turn intimidating problems into small, solvable steps.",
+              "Your future self will thank you for writing readable code and leaving good notes today.",
+              "Not every day is a breakthrough, and that is okay—momentum lives in the ordinary days.",
+              "From blank terminal to working prototype: trust the process one function at a time.",
+              "Patience is reading the stack trace twice before rewriting the whole file.",
+              "Small rooms, big ideas, and a laptop fan working overtime.",
+              "Discipline is opening the editor even when motivation takes the day off.",
+              "Every bug you debug carefully sharpens how you design the next system.",
+              "Build practical tools you actually want to use, then refine the edges.",
+              "Struggle is not a sign you are failing—it is proof you are learning something new.",
+              "Clean architecture starts with understanding the problem before touching the keyboard.",
+              "One passing test at a time is still forward motion.",
+              "Stay calm when things break; every stable system started out fragile.",
+              "Consistency over intensity—show up tomorrow and make it slightly better."
+          ]
+
+          day_index = datetime.datetime.now(datetime.timezone.utc).timetuple().tm_yday
+          quote = quotes[day_index % len(quotes)]
+          replacement = f'<!-- QUOTE_START -->\n> *"{quote}"*\n<!-- QUOTE_END -->'
+
+          p = pathlib.Path("README.md")
+          text = p.read_text(encoding="utf-8")
+          start, end = "<!-- QUOTE_START -->", "<!-- QUOTE_END -->"
+
+          if start not in text or end not in text:
+              raise SystemExit("Markers not found in README.md")
+
+          updated = text.split(start)[0] + replacement + text.split(end)[1]
+          p.write_text(updated, encoding="utf-8")
+          EOF
+
+      - name: Commit and push
+        run: |
+          git config user.name "Sambit Kumar Garanayak"
+          git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet || git commit -m "chore(readme): update daily dev quote"
+          git pull --rebase
+          git push
