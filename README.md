@@ -50,7 +50,7 @@ current_explorations:
 <div align="center">
 
 <!-- QUOTE_START -->
-> *"Simplicity is prerequisite for reliability."*
+> *"Clean architecture starts with understanding the problem before touching the keyboard."*
 <!-- QUOTE_END -->
 
 </div>
