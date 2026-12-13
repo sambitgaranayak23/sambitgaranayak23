@@ -13,7 +13,7 @@
 <br/>
 
 <!-- QUOTE_START -->
-> *"Clean architecture starts with understanding the problem before touching the keyboard."*
+> *"One passing test at a time is still forward motion."*
 <!-- QUOTE_END -->
 
 </div>
