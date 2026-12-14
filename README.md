@@ -13,7 +13,7 @@
 <br/>
 
 <!-- QUOTE_START -->
-> *"One passing test at a time is still forward motion."*
+> *"Stay calm when things break; every stable system started out fragile."*
 <!-- QUOTE_END -->
 
 </div>
