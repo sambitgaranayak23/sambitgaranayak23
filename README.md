@@ -13,7 +13,7 @@
 <br/>
 
 <!-- QUOTE_START -->
-> *"Stay calm when things break; every stable system started out fragile."*
+> *"Consistency over intensity—show up tomorrow and make it slightly better."*
 <!-- QUOTE_END -->
 
 </div>
