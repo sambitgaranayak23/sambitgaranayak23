@@ -13,7 +13,7 @@
 <br/>
 
 <!-- QUOTE_START -->
-> *"Consistency over intensity—show up tomorrow and make it slightly better."*
+> *"Simplicity is prerequisite for reliability."*
 <!-- QUOTE_END -->
 
 </div>
