@@ -13,7 +13,7 @@
 <br/>
 
 <!-- QUOTE_START -->
-> *"Simplicity is prerequisite for reliability."*
+> *"Ship small improvements every day—consistency compounds faster than hype."*
 <!-- QUOTE_END -->
 
 </div>
