@@ -13,7 +13,7 @@
 <br/>
 
 <!-- QUOTE_START -->
-> *"Ship small improvements every day—consistency compounds faster than hype."*
+> *"Half of software engineering is debugging code you wrote two weeks ago with confidence."*
 <!-- QUOTE_END -->
 
 </div>
