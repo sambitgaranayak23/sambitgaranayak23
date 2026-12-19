@@ -13,7 +13,7 @@
 <br/>
 
 <!-- QUOTE_START -->
-> *"Half of software engineering is debugging code you wrote two weeks ago with confidence."*
+> *"Every error log is just the system telling you where to look next."*
 <!-- QUOTE_END -->
 
 </div>
