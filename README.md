@@ -13,7 +13,7 @@
 <br/>
 
 <!-- QUOTE_START -->
-> *"Every error log is just the system telling you where to look next."*
+> *"Progress rarely looks loud; most days it is just showing up and pushing one clean commit."*
 <!-- QUOTE_END -->
 
 </div>
