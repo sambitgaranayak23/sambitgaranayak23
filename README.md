@@ -13,7 +13,7 @@
 <br/>
 
 <!-- QUOTE_START -->
-> *"Progress rarely looks loud; most days it is just showing up and pushing one clean commit."*
+> *"You do not need everything figured out on day one—just build the next working piece."*
 <!-- QUOTE_END -->
 
 </div>
