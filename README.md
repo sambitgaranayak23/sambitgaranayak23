@@ -13,7 +13,7 @@
 <br/>
 
 <!-- QUOTE_START -->
-> *"You do not need everything figured out on day one—just build the next working piece."*
+> *"Real growth happens in the quiet hours between stuck and solved."*
 <!-- QUOTE_END -->
 
 </div>
