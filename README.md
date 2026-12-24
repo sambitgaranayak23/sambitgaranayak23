@@ -13,7 +13,7 @@
 <br/>
 
 <!-- QUOTE_START -->
-> *"Real growth happens in the quiet hours between stuck and solved."*
+> *"A broken build at 1 AM teaches more than ten tutorials ever will."*
 <!-- QUOTE_END -->
 
 </div>
