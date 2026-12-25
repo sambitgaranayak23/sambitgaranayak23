@@ -13,7 +13,7 @@
 <br/>
 
 <!-- QUOTE_START -->
-> *"A broken build at 1 AM teaches more than ten tutorials ever will."*
+> *"Keep your stack simple, your commits honest, and your curiosity stubborn."*
 <!-- QUOTE_END -->
 
 </div>
